@@ -1,0 +1,14 @@
+{
+  "commons.css": "/dist/commons.d1b6b56c3bd3105883bd.css",
+  "commons.js": "/dist/commons.be101edbe708148447d7.js",
+  "admin.css": "/dist/admin.3533831620c24628a8da.css",
+  "admin.js": "/dist/admin.d6f9c91f8c358523349f.js",
+  "app.css": "/dist/app.bdeb825d87550aee7a6e.css",
+  "app.js": "/dist/app.44f2f694cd6aa97d582b.js",
+  "vendors.admin.js": "/dist/vendors.admin.7a092624d744aee26435.js",
+  "vendors.app.js": "/dist/vendors.app.c74754e90c4fe10a3be9.js",
+  "5.55843deacb623403b4d8.js": "/dist/5.55843deacb623403b4d8.js",
+  "fonts/index.scss": "/dist/fonts/founders-grotesk-regular.woff2",
+  "images/index.scss": "/dist/images/yellow-texture.png",
+  "images/wave.png": "/dist/images/wave.png"
+}
